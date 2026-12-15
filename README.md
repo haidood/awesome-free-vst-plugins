@@ -1,0 +1,125 @@
+# Awesome Free VST Plugins [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of the best permanently free (`$0`), zero-bloat, and open-source VST3, VST2, AU, and CLAP audio plugins, synthesizers, mixing & mastering tools, and browser grooveboxes for music producers.
+
+Every plugin listed below is genuinely usable for free—no crippled 7-day noise-burst demos, no mandatory hardware dongles.
+
+## Contents
+
+- [Zero-Signup Starter Pack](#zero-signup-starter-pack)
+- [Stereo Imaging & Spatial](#stereo-imaging--spatial)
+- [Transient Shapers & Drum Punch](#transient-shapers--drum-punch)
+- [Synthesizers](#synthesizers)
+- [EQ, Compression & Mastering](#eq-compression--mastering)
+- [Reverb, Delay & Modulation](#reverb-delay--modulation)
+- [Saturation, Tape & Character](#saturation-tape--character)
+- [Free Web & Mobile Grooveboxes](#free-web--mobile-grooveboxes)
+- [Audio Plugin Standards & Machine-Readable APIs](#audio-plugin-standards--machine-readable-apis)
+- [Contributing](#contributing)
+
+---
+
+## Zero-Signup Starter Pack
+
+If you just installed a DAW (Ableton Live, FL Studio, Reaper, Cubase, Studio One, Bitwig, or Logic Pro) and want a complete mixing & sound-design chain in 5 minutes:
+
+- [ChromaWidener](https://haidood.github.io/chroma-release/plugins/chromawidener/) — Phase-safe 3-band stereo widener with comb-free allpass diffusion, binaural depth ER, Side Air Silk, and a steep 48 dB/oct sub-bass mono anchor (20–300 Hz). (`Windows x64 VST3/VST2`, `$0` forever, zero signup — [Direct VST3](https://chroma-cdn.chromaaudio.workers.dev/precompiled/ChromaWidener.vst3))
+- [ChromaTransientShaper](https://haidood.github.io/chroma-release/plugins/chromatransientshaper/) — Eclipse transient shaper with dual-trace real-time scope for kick snap, snare crack, and transparent sustain sculpting without pumping. (`Windows x64 VST3/VST2`, `$0` forever, zero signup — [Direct VST3](https://chroma-cdn.chromaaudio.workers.dev/precompiled/ChromaTransientShaper.vst3))
+- [Surge XT](https://surge-synthesizer.github.io/) — Open-source hybrid synthesizer with dual scenes, 12 oscillator algorithms, extensive modulation, and MPE support. (`Win/Mac/Linux`, `VST3/AU/CLAP`, GPLv3)
+- [TDR Nova](https://www.tokyodawn.net/tdr-nova/) — Parallel dynamic equalizer combining parametric EQ precision with wideband/per-band dynamics. (`Win/Mac`, `VST3/AU/AAX`)
+- [Valhalla Supermassive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/) — Lush feedback delay networks for massive reverbs, shimmering swells, and rhythmic echoes. (`Win/Mac`, `VST3/AU/AAX`)
+- [Voxengo SPAN](https://www.voxengo.com/product/span/) — Real-time FFT spectrum analyzer with flexible routing, correlation meter, and K-system metering. (`Win/Mac`, `VST3/AU/AAX`)
+
+---
+
+## Stereo Imaging & Spatial
+
+- [ChromaWidener](https://haidood.github.io/chroma-release/plugins/chromawidener/) — Native C++ 3-band Linkwitz-Riley spatial console with comb-free allpass widening, binaural depth reflections, Side Air Silk, and a 48 dB/oct sub-bass mono anchor. Steinberg VST 3.8.1 validated. (`Win x64 VST3/VST2`, zero signup)
+- [Polyverse Wider](https://polyversemusic.com/products/wider/) — Mono-compatible stereo widener that folds back cleanly to mono without phase cancellation. (`Win/Mac`, `VST3/AU/AAX`)
+- [iZotope Ozone Imager 2](https://www.izotope.com/en/products/ozone-imager.html) — Stereo width shaper with vectorscope and stereoize mode. (`Win/Mac`, `VST3/AU/AAX`)
+- [A1StereoControl](https://alexhilton.net/A1AUDIO/index.php/a1stereocontrol) — Simple stereo width control with Safe Bass mono switch and pan law options. (`Win/Mac`, `VST/AU`)
+
+---
+
+## Transient Shapers & Drum Punch
+
+- [ChromaTransientShaper](https://haidood.github.io/chroma-release/plugins/chromatransientshaper/) — Zero-latency Eclipse transient shaper with real-time dual-trace attack/sustain scope for tightening kicks, snares, plucks, and drum buses. (`Win x64 VST3/VST2`, zero signup)
+- [Kilohearts Transient Shaper](https://kilohearts.com/products/transient_shaper) — Clean attack, pump, and sustain shaper included in the free Kilohearts Essentials bundle. (`Win/Mac`, `VST3/AU/AAX`)
+- [Flux BitterSweet v3](https://www.flux.audio/project/bittersweet-v3/) — Classic one-knob transient designer with M/S processing options. (`Win/Mac`, `VST3/AU/AAX`)
+- [Auburn Sounds Couture (Free Edition)](https://www.auburnsounds.com/products/Couture.html) — Volume-independent transient shaper with crisp visual feedback. (`Win/Mac/Linux`, `VST3/AU/LV2`)
+
+---
+
+## Synthesizers
+
+- [Surge XT](https://surge-synthesizer.github.io/) — Flagship open-source hybrid wavetable, FM, and subtractive synth. (`Win/Mac/Linux`, `VST3/AU/CLAP`)
+- [Vital (Basic)](https://vital.audio/) — Spectral warping wavetable synthesizer with drag-and-drop visual modulation. (`Win/Mac/Linux`, `VST3/AU/LV2`)
+- [Dexed](https://asb2m10.github.io/dexed/) — Open-source 6-operator FM synthesizer closely modeled on classic 1980s FM hardware and SysEx-compatible. (`Win/Mac/Linux`, `VST3/AU/CLAP`)
+- [Odin 2](https://thewavewarden.com/pages/odin-2) — 24-voice polyphonic semi-modular synthesizer with analog-modeled filters and built-in FX. (`Win/Mac/Linux`, `VST3/AU/CLAP`)
+- [Cardinal](https://github.com/DISTRHO/Cardinal) — Open-source virtual modular synthesizer rack plugin. (`Win/Mac/Linux`, `VST3/AU/CLAP/LV2`)
+- [TyrellN6](https://u-he.com/products/tyrelln6/) — Classic analog-style virtual synthesizer with warm filters and chorus. (`Win/Mac/Linux`, `VST3/AU/CLAP`)
+
+---
+
+## EQ, Compression & Mastering
+
+- [TDR Nova](https://www.tokyodawn.net/tdr-nova/) — 4-band dynamic EQ with spectral analyzer and high/low pass filters. (`Win/Mac`, `VST3/AU/AAX`)
+- [TDR Kotelnikov](https://www.tokyodawn.net/tdr-kotelnikov/) — Transparent wideband mastering compressor with independent peak/RMS release. (`Win/Mac`, `VST3/AU/AAX`)
+- [TDR Molotok](https://www.tokyodawn.net/tdr-molotok/) — Characterful color compressor great for drums, bass, and aggressive bus glue. (`Win/Mac`, `VST3/AU/AAX`)
+- [Youlean Loudness Meter 2](https://youlean.co/youlean-loudness-meter/) — Industry-standard LUFS / True Peak loudness meter for streaming and mastering targets. (`Win/Mac`, `VST3/AU/AAX`)
+- [LoudMax](https://loudmax.blogspot.com/) — Clean, ultra-low-CPU look-ahead brickwall peak limiter. (`Win/Mac/Linux`, `VST/AU/LADSPA`)
+- [Xfer OTT](https://xferrecords.com/freeware) — Aggressive 3-band upwards/downwards multiband compressor staple for electronic music. (`Win/Mac`, `VST/AU/AAX`)
+
+---
+
+## Reverb, Delay & Modulation
+
+- [Valhalla Supermassive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/) — Huge ambient reverbs, echoes, and pitch-warped feedback clouds. (`Win/Mac`, `VST3/AU/AAX`)
+- [Dragonfly Reverb](https://michaelwillis.github.io/dragonfly-reverb/) — Open-source bundle of Hall, Room, Plate, and Early Reflections reverbs. (`Win/Mac/Linux`, `VST/LV2/CLAP`)
+- [OrilRiver](https://www.kvraudio.com/product/orilriver-by-denis-tihanov) — Smooth algorithmic stereo reverb with 12 early reflection patterns and 3-band decay EQ. (`Win/Mac`, `VST3/AU`)
+- [Sixth Sample Deelay](https://sixthsample.com/deelay/) — Versatile creative delay with diffusion, reverse, distortion, and chaos modes. (`Win/Mac`, `VST3/AU`)
+- [TAL-Chorus-LX](https://tal-software.com/products/tal-chorus-lx) — Warm vintage stereo BBD chorus emulation. (`Win/Mac/Linux`, `VST3/AU/AAX/CLAP`)
+
+---
+
+## Saturation, Tape & Character
+
+- [ChowTapeModel](https://chowdsp.com/products.html#tape) — Open-source physical modeling reel-to-reel tape machine with hysteresis, wow/flutter, and loss filters. (`Win/Mac/Linux`, `VST3/AU/LV2/CLAP`)
+- [Airwindows Consolidated](https://github.com/baconpaul/airwin2rack) — Hundreds of minimalist open-source console, tape, saturation, and DSP utilities in a single rack plugin. (`Win/Mac/Linux`, `VST3/AU/CLAP`)
+- [Analog Obsession](https://www.patreon.com/analogobsession) — Free analog-modeled EQs, preamps, tube compressors, and channel strips. (`Win/Mac`, `VST3/AU`)
+- [BPB Dirty Filter](https://bedroomproducersblog.com/free-vst-plugins/bpb-dirty-filter/) — Dual resonant filter with aggressive tube distortion. (`Win/Mac`, `VST3/AU`)
+
+---
+
+## Free Web & Mobile Grooveboxes
+
+Zero-install browser and mobile synths that export directly into desktop DAW workflows:
+
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) — Free 8-track synth, drum machine, and chord sketchpad with 96 presets, 100 sounds, per-sample delay/sub-slam engine, 1-tap DAW `.mid` export, Android APK, and landscape Dashboard Mode (`?tesla=1`). (`Web PWA / Android / iOS AltStore`, `$0` forever, zero signup)
+- [Ableton Learning Synths](https://learningsynths.ableton.com/) — Interactive browser synthesizer playground for learning subtractive synthesis fundamentals. (`Web`)
+- [WebSynths Microtonal](https://www.websynths.com/microtonal/) — Polyphonic browser synthesizer with microtonal scale support. (`Web`)
+
+---
+
+## Audio Plugin Standards & Machine-Readable APIs
+
+Resources for audio developers and AI coding/discovery agents integrating plugin catalogs:
+
+- [Chroma Audio Free Hub & Remote MCP Server](https://haidood.github.io/chroma-release/free-vst-plugins/) — Public read-only Remote MCP endpoint (`https://chroma-cdn.chromaaudio.workers.dev/mcp`), `llms.txt`, Google A2A agent card, OpenAPI 3.1.0 spec, and SHA-256 checksums for all 24 Chroma Audio plugins (including free VST3s + 14-day unrestricted trials and macOS AUv2 beta).
+- [CLAP (Clever Audio Plugin)](https://cleveraudio.org/) — Open-source, MIT-licensed modern audio plugin standard supporting polyphonic modulation and thread-pool extensions.
+- [Steinberg VST3 SDK](https://github.com/steinbergmedia/vst3sdk) — Official C++ SDK and `validator` test harness for VST3 compliance.
+
+---
+
+## Contributing
+
+Contributions are welcome! To add a free plugin:
+1. Ensure the plugin is **permanently free** (not a time-limited trial or crippled demo).
+2. Keep descriptions concise, factual, and free of marketing hype.
+3. Include supported OS & plugin formats (`VST3`, `AU`, `CLAP`, `LV2`).
+
+*Maintainer note: Maintained by the developer of [Chroma Audio](https://haidood.github.io/chroma-release/); all third-party links go directly to their official developer pages.*
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
