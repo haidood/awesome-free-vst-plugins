@@ -4,7 +4,7 @@ Starting **January 22, 2027**, BandLab Studio moves core project editing behind 
 
 This community guide covers the exact stem export workflow, free desktop DAW replacements across Windows, macOS, and Linux, permanently free offline VST3/AU/CLAP plugins, and a free phone/browser beat studio for mobile sketching.
 
-For an interactive checklist, direct installer downloads, and a live local audio audition bench, see the [BandLab Escape Hub](https://chroma-cdn.chromaaudio.workers.dev/bandlab) and the [Zero-Install Browser DSP Tester](https://chroma-cdn.chromaaudio.workers.dev/demo).
+For an interactive checklist, direct installer downloads, and a local browser audio audition bench, see the [BandLab Migration Hub (`/bandlab`)](https://chroma-cdn.chromaaudio.workers.dev/bandlab) and the [Browser DSP Bench (`/demo`)](https://chroma-cdn.chromaaudio.workers.dev/demo).
 
 ## Contents
 
@@ -32,7 +32,7 @@ Do not rely on cloud project archives remaining editable after the cutoff. Expor
 
 ### Audition Your Exported WAV Before Installing Anything
 
-Want to hear how native offline studio processing handles your exported BandLab mixdown before downloading a single installer? Drop your local `.wav` or `.mp3` bounce into the [Zero-Install Browser DSP Tester](https://chroma-cdn.chromaaudio.workers.dev/demo). Audio runs 100% locally in your browser via WebAudio with zero file upload, so you can toggle `DRY` vs `WET` instantly.
+To hear how offline studio processing handles your exported BandLab mixdown before installing desktop software, drop your local `.wav` or `.mp3` bounce into the [Browser DSP Bench (`/demo`)](https://chroma-cdn.chromaaudio.workers.dev/demo). Audio runs 100% locally in your browser via WebAudio with zero file upload, allowing instant `DRY` vs `WET` comparison.
 
 ## 2. Free Local Desktop DAW Replacements
 
@@ -42,7 +42,7 @@ Every DAW below runs locally on your own computer with full project ownership an
 - **[Apple GarageBand](https://www.apple.com/mac/garageband/)** (`macOS / iOS`, free forever): Pre-installed on Mac with Audio Unit (AUv2) plugin support, solid stock instruments and drum grooves, and direct project compatibility if you ever move up to Logic Pro.
 - **[LMMS](https://lmms.io/)** (`Windows / macOS / Linux`, free and open source, GPLv2): Pattern-based beatmaker and synthesizer workstation with piano roll, built-in instruments, sample tracks, and Windows VST2 hosting. Ideal for beatmakers coming from loop and pattern workflows.
 - **[Ardour](https://ardour.org/)** (`Windows / macOS / Linux`, open source, GPLv2): Mature multitrack recording, mixing, and MIDI DAW supporting VST3, VST2, AU, LV2, and CLAP plugins. Free to compile from source on all platforms or install directly from Linux package repositories, with optional pay-what-you-want official binaries.
-- **[REAPER (Evaluation)](https://www.reaper.fm/)** (`Windows / macOS / Linux`, 60-day unrestricted evaluation, one-time $60 discounted personal license): Ultra-fast, low-CPU DAW with rock-solid VST3, VST2, AU, CLAP, and LV2 hosting, custom routing, and zero subscription lock-in.
+- **[REAPER (Evaluation)](https://www.reaper.fm/)** (`Windows / macOS / Linux`, 60-day unrestricted evaluation, one-time $60 discounted personal license): Fast, low-CPU DAW with reliable VST3, VST2, AU, CLAP, and LV2 hosting, custom routing, and zero subscription lock-in.
 - **[Audacity](https://www.audacityteam.org/)** (`Windows / macOS / Linux`, free and open source, GPLv3): Useful companion editor for trimming stems, normalizing vocal takes, and quick batch WAV/FLAC/MP3 conversions with VST3/AU/LV2 support.
 
 ## 3. Import Your Exported BandLab Stems Cleanly
@@ -60,16 +60,20 @@ Once your local DAW is installed:
 
 Every plugin listed here works completely offline with zero recurring fees and zero iLok dongle bloat.
 
-### Chroma Audio Permanent Freebies (Zero Signup, Zero iLok, Offline Forever)
+### Chroma Audio 5 Free Forever Plugins (`$0`, Zero Signup, Zero iLok)
 
-All Chroma Audio free desktop plugins are native C++ builds validated against the official Steinberg VST 3.8.1 validator (`47/47`) and Apple `auval -v` on macOS, with zero account login required. Download links and SHA-256 verification live on the [Chroma Audio Free VST Plugins Hub](https://haidood.github.io/chroma-release/free-vst-plugins/) and the [BandLab Escape Hub](https://chroma-cdn.chromaaudio.workers.dev/bandlab):
+All Chroma Audio desktop plugins are unsigned indie native C++ builds validated against the official Steinberg VST 3.8.1 validator (`47/47`) and Apple `auval -v` on macOS, with zero account login required. Direct downloads and published SHA-256 checksums (`https://chroma-cdn.chromaaudio.workers.dev/checksums.json`) live on the [Chroma Audio Free VST Plugins Hub](https://haidood.github.io/chroma-release/free-vst-plugins/) and the [BandLab Migration Hub (`/bandlab`)](https://chroma-cdn.chromaaudio.workers.dev/bandlab):
 
-1. **[ChromaWidener (Windows x64)](https://haidood.github.io/chroma-release/plugins/chromawidener/)** (`Win64 VST3 / VST2`, `$0` forever): Phase-safe 3-band stereo widener with comb-free allpass diffusion, binaural depth early reflections, Side Air Silk, and a 48 dB/oct sub-bass mono anchor (20 to 300 Hz).
-2. **[ChromaWidener (Universal macOS)](https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip)** (`macOS Apple Silicon M1 to M4 + Intel AUv2 / VST3`, `$0` forever): Native Universal macOS AUv2 and VST3 build of ChromaWidener for GarageBand, Logic Pro, Ableton Live, Waveform Free, and REAPER.
-3. **[ChromaTransientShaper](https://haidood.github.io/chroma-release/plugins/chromatransientshaper/)** (`Win64 VST3 / VST2`, `$0` forever): Level-independent differential envelope transient shaper with dual-trace oscilloscope for tightening kick punch, snare crack, and room sustain.
-4. **[ChromaMirror](https://haidood.github.io/chroma-release/plugins/chromamirror/)** (`Win64 VST3 / VST2`, `$0` forever): Real-time polyphonic negative-harmony and modal audio mirror with transient protection, formant lock, and 96 presets for flipping melodies and loops into dark or alternate harmonic colors.
-5. **[ChromaShave](https://haidood.github.io/chroma-release/plugins/chromashave/)** (`Win64 VST3 / VST2`, `$0` forever): Clip-residue tuned air and adaptive sub-bass shaper with 24 presets and BS.1770 loudness matching for crisp 808s and drums.
-6. **[Chroma27](https://haidood.github.io/chroma-release/plugins/chroma27/)** (`Win64 VST3 / VST2`, `$0` forever): Single-orb creative multi-processor combining mirror counterpoint, clip-residue tuned air, prime-ratio glass halo, and a 48 dB/oct mono sub anchor (32 presets).
+1. **[ChromaWidener](https://haidood.github.io/chroma-release/plugins/chromawidener/)** (`Win64 VST3/VST2` and `Universal macOS Apple Silicon M1-M4 + Intel AUv2/VST3`, `$0` forever): Phase-safe 3-band stereo widener with comb-free allpass diffusion, binaural depth early reflections, Side Air Silk, and a 48 dB/oct sub-bass mono anchor (20 to 300 Hz). Direct [Universal macOS AU+VST3 download](https://chroma-cdn.chromaaudio.workers.dev/download/macoswidener).
+2. **[ChromaTransientShaper](https://haidood.github.io/chroma-release/plugins/chromatransientshaper/)** (`Win64 VST3/VST2`, `$0` forever): Level-independent differential envelope transient shaper with dual-trace oscilloscope for tightening kick punch, snare crack, and room sustain.
+3. **[ChromaMirror](https://haidood.github.io/chroma-release/plugins/chromamirror/)** (`Win64 VST3/VST2`, `$0` forever): Real-time polyphonic negative-harmony and modal audio mirror with transient protection, formant lock, and 96 presets for reshaping melodies and loops into alternate harmonic colors.
+4. **[ChromaShave](https://haidood.github.io/chroma-release/plugins/chromashave/)** (`Win64 VST3/VST2`, `$0` forever): Clip-residue tuned air and adaptive sub-bass shaper with 24 presets and BS.1770 loudness matching for 808s and drums.
+5. **[Chroma27](https://haidood.github.io/chroma-release/plugins/chroma27/)** (`Win64 VST3/VST2`, `$0` forever): Single-orb creative multi-processor combining mirror counterpoint, clip-residue tuned air, prime-ratio glass halo, and a 48 dB/oct mono sub anchor (32 presets).
+
+Optional Chroma Audio expansion tiers (all perpetual offline licenses, zero subscriptions, zero iLok):
+- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack ([Indie Mix Pack](https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5)).
+- **Complete 38-Plugin Win64 + macOS Suite (`$15` one-time)**: All 26 Win64 VST3/VST2 and 12 Universal macOS AUv2/VST3 plugins ([Complete Suite](https://chroma-cdn.chromaaudio.workers.dev/buy) | [macOS AUv2 Suite](https://chroma-cdn.chromaaudio.workers.dev/download/macosau) | [macOS VST3 Suite](https://chroma-cdn.chromaaudio.workers.dev/download/macosvst3)).
+- **Free Holiday Pass (Through Jan 5)**: Full suite access through January 5, 2027 with no card required ([Free Holiday Pass](https://chroma-cdn.chromaaudio.workers.dev/xmas)).
 
 ### Essential Cross-Platform Free Offline Plugins (Community Picks)
 
@@ -112,4 +116,4 @@ Before closing your BandLab account or walking away after January 22, 2027, veri
 - [ ] Every installed VST3/AU/CLAP plugin scans and reloads saved presets with Wi-Fi disabled.
 - [ ] Your project folder is backed up to a second physical drive.
 
-Need help troubleshooting stem alignment, DAW setup, or plugin scanning? Open an issue or PR in this repository, or check the [BandLab Escape Hub](https://chroma-cdn.chromaaudio.workers.dev/bandlab).
+Need help troubleshooting stem alignment, DAW setup, or plugin scanning? Open an issue or PR in this repository, or check the [BandLab Migration Hub (`/bandlab`)](https://chroma-cdn.chromaaudio.workers.dev/bandlab).
